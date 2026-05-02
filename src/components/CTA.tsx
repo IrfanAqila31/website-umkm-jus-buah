@@ -6,15 +6,31 @@ const CTA = () => {
   return (
     <section id="pesan" className="py-12 bg-white">
       <div className="max-w-5xl mx-auto px-5">
-        <div className="bg-orange-50 border border-orange-100 rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-center justify-between gap-6 shadow-sm">
-          <div className="text-center md:text-left">
-            <h2 className="text-xl md:text-2xl font-bold text-slate-800 mb-2">
+        <div className="bg-orange-50 border border-orange-100 rounded-3xl p-8 md:p-10 lg:p-12 flex flex-col md:flex-row items-center justify-between gap-10 shadow-sm relative overflow-hidden">
+          
+          {/* Efek Lingkaran Tipis di Latar Belakang */}
+          <div className="absolute top-0 right-0 -mt-8 -mr-8 w-32 h-32 bg-orange-200/40 rounded-full blur-2xl"></div>
+          <div className="absolute bottom-0 left-0 -mb-8 -ml-8 w-32 h-32 bg-orange-300/30 rounded-full blur-2xl"></div>
+
+          <div className="text-center md:text-left flex-1 relative z-10">
+            <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-slate-800 mb-4">
               Segarkan Harimu Sekarang!
             </h2>
-            <p className="text-slate-600 text-sm md:text-base">
-              Pesan jus buah segar tanpa pemanis buatan langsung melalui
-              WhatsApp.
+            <p className="text-slate-600 text-base md:text-lg mb-6 leading-relaxed max-w-2xl">
+              Nikmati kesegaran jus buah murni tanpa tambahan pemanis buatan, di-blend langsung saat Anda pesan. Kami juga siap melayani pemesanan jumlah besar untuk rapat, arisan, atau kumpul keluarga.
             </p>
+            
+            <div className="flex flex-wrap items-center justify-center md:justify-start gap-3 text-sm font-semibold text-slate-700">
+              <span className="flex items-center gap-1.5 bg-white/80 backdrop-blur px-4 py-2 rounded-full shadow-sm border border-orange-100/50">
+                ✨ 100% Buah Asli
+              </span>
+              <span className="flex items-center gap-1.5 bg-white/80 backdrop-blur px-4 py-2 rounded-full shadow-sm border border-orange-100/50">
+                🚚 Bisa Delivery
+              </span>
+              {/* <span className="flex items-center gap-1.5 bg-white/80 backdrop-blur px-4 py-2 rounded-full shadow-sm border border-orange-100/50">
+                📦 Terima Partai Besar
+              </span> */}
+            </div>
           </div>
 
           <a

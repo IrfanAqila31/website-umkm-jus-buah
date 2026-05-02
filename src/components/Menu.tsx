@@ -15,11 +15,11 @@ const MenuCard = ({ item }: { item: MenuItem }) => (
     className="group bg-white rounded-xl md:rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-slate-100 flex flex-col"
   >
     {/* Image Wrapper */}
-    <div className="relative w-full h-32 md:h-48 overflow-hidden">
+    <div className="relative w-full aspect-square overflow-hidden">
       <img 
         src={item.image} 
         alt={item.name} 
-        className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-in-out"
+        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out"
       />
       {/* Badge */}
       {item.badge && (
@@ -44,10 +44,10 @@ const MenuCard = ({ item }: { item: MenuItem }) => (
 );
 
 const Menu = () => {
-  const [activeCategory, setActiveCategory] = useState<'Jus Buah' | 'Camilan'>('Jus Buah');
+  const [activeCategory, setActiveCategory] = useState<'Jus Buah' | 'Cemilan'>('Jus Buah');
 
   const currentItems = activeCategory === 'Jus Buah' ? juiceItems : snackItems;
-  const title = activeCategory === 'Jus Buah' ? 'Menu Jus Segar Kami' : 'Camilan Pendamping';
+  const title = activeCategory === 'Jus Buah' ? 'Menu Jus Segar Kami' : 'Cemilan Pendamping';
   const subtitle = activeCategory === 'Jus Buah' ? 'Pilihan Terbaik' : 'Pelengkap Spesial';
 
   return (
@@ -83,22 +83,24 @@ const Menu = () => {
               Jus Buah
             </button>
             <button 
-              onClick={() => setActiveCategory('Camilan')}
+              onClick={() => setActiveCategory('Cemilan')}
               className={`px-6 py-2.5 rounded-full font-semibold transition-all duration-300 border ${
-                activeCategory === 'Camilan' 
+                activeCategory === 'Cemilan' 
                   ? 'bg-orange-500 text-white border-orange-500 shadow-md scale-105' 
                   : 'bg-white text-slate-600 border-slate-200 hover:border-orange-200 hover:bg-orange-50 hover:text-orange-500'
               }`}
             >
-              Camilan
+              Cemilan
             </button>
           </nav>
 
           {/* Grid Cards Dinamis */}
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-6 max-w-7xl mx-auto min-h-[400px]">
-            {currentItems.map((item) => (
-              <MenuCard key={item.id} item={item} />
-            ))}
+          <div className="min-h-[400px]">
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-6 max-w-7xl mx-auto">
+              {currentItems.map((item) => (
+                <MenuCard key={item.id} item={item} />
+              ))}
+            </div>
           </div>
 
         </div>

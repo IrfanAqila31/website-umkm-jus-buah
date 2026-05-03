@@ -9,7 +9,7 @@ const Footer = () => {
           {/* Brand Info */}
           <div className="flex flex-col gap-4">
             <a href="#" className="flex items-center gap-2 w-fit">
-              <div className="w-10 h-10 bg-gradient-to-tr from-orange-400 to-orange-600 rounded-full flex items-center justify-center shadow-md">
+              <div className="w-10 h-10 bg-linear-to-tr from-orange-400 to-orange-600 rounded-full flex items-center justify-center shadow-md">
                 <span className="text-white font-bold text-xl">J</span>
               </div>
               <span className="font-bold text-xl tracking-tight text-white">

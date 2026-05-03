@@ -22,7 +22,7 @@ export default function Hero() {
             Lihat Menu
           </a>
           <a 
-            href="#location" 
+            href="#lokasi" 
             className="px-7 md:px-8 py-3 rounded-full font-medium text-sm md:text-base bg-white text-gray-900 hover:bg-gray-100 transition duration-300 shadow-lg"
           >
             Kunjungi Stand

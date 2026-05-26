@@ -30,9 +30,9 @@ const Navbar = () => {
           
           {/* Logo */}
           <a href="#" className="flex items-center gap-2 z-50 relative">
-            <div className="w-10 h-10 bg-linear-to-tr from-orange-400 to-orange-600 rounded-full flex items-center justify-center shadow-md">
+            {/* <div className="w-10 h-10 bg-linear-to-tr from-orange-400 to-orange-600 rounded-full flex items-center justify-center shadow-md">
               <span className="text-white font-bold text-xl">J</span>
-            </div>
+            </div> */}
             <span className={`font-bold text-xl tracking-tight transition-colors duration-300 ${scrolled ? 'text-slate-800' : 'text-white'}`}>
               Jus <span className="text-orange-500">Buah</span>
             </span>
